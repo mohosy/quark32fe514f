@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quark</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Quark</h1>
+    <p>Logic gate net simulator. Build tiny circuits and watch signal propagation.</p>
+
+    <section class="controls">
+      <label>Input A
+        <input id="a" type="checkbox" />
+      </label>
+      <label>Input B
+        <input id="b" type="checkbox" checked />
+      </label>
+      <label>Input C
+        <input id="c" type="checkbox" />
+      </label>
+      <label>Gate 1
+        <select id="g1">
+          <option>AND</option><option>OR</option><option>XOR</option><option>NAND</option><option>NOR</option>
+        </select>
+      </label>
+      <label>Gate 2
+        <select id="g2">
+          <option>XOR</option><option>AND</option><option>OR</option><option>NAND</option><option>NOR</option>
+        </select>
+      </label>
+      <button id="tick">tick</button>
+      <button id="auto">auto</button>
+      <button id="stop">stop</button>
+      <button id="noise">random noise</button>
+    </section>
+
+    <canvas id="net" width="960" height="520"></canvas>
+    <p id="status">Ready.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
